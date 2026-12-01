@@ -8323,5 +8323,33 @@
         "text": "going to Satans house?"
       }
     ]
+  },
+  {
+    "time": "2026-12-01T19:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Making Christmas Music!"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/nepuPadoru.webp"
+      },
+      {
+        "type": "rEmote",
+        "reverse": true,
+        "image": "30/nepuPadoru.webp"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T18:00:00.000+00:00",
+    "hideDate": true,
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "ootremake.webp"
+      }
+    ]
   }
 ]
