@@ -8352,12 +8352,16 @@
     ]
   },
   {
-    "time": "2026-12-03T18:00:00.000+00:00",
-    "hideDate": true,
+    "time": "2026-12-03T22:00:00.000+00:00",
+    "youtubeId": "7rgHggGYtMY",
     "layout": [
       {
-        "type": "titleLogo",
-        "image": "madoumonogatarisegasaturn.webp"
+        "type": "title",
+        "text": "ASMR Upload"
+      },
+      {
+        "type": "comment",
+        "text": "Needy Daughter wants your attention!"
       }
     ]
   }
