@@ -8364,5 +8364,32 @@
         "text": "Needy Daughter wants your attention!"
       }
     ]
+  },
+  {
+    "time": "2026-12-05T23:00:00.000+00:00",
+    "discord": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "Discord Hangout"
+      },
+      {
+        "type": "comment",
+        "text": "Playing Roblox"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-06T21:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Christmas Karaoke!"
+      },
+      {
+        "type": "comment",
+        "text": "Singing & Dancing! YAY!"
+      }
+    ]
   }
 ]
