@@ -8389,6 +8389,15 @@
       {
         "type": "comment",
         "text": "Singing & Dancing! YAY!"
+      },
+      {
+        "type": "lEmote",
+        "reverse": true,
+        "image": "30/nepuPadoru.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/nepuPadoru.webp"
       }
     ]
   }
