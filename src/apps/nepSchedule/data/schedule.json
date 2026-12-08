@@ -8409,5 +8409,125 @@
         "image": "callofponchymahjongwarfare.webp"
       }
     ]
+  },
+  {
+    "time": "2026-12-08T16:00:00.000+00:00",
+    "youtubeId": "Al6sBTNCaGI",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Youtube upload"
+      },
+      {
+        "type": "comment",
+        "text": "11 More minutes of Neppie out of context"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-08T23:00:00.000+00:00",
+    "youtubeId": "hIdXa81-rAo",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Santa Kiki & Elf Neppie!"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "comment",
+        "text": "on the <span class=\"katabasisColour\">Katabasis</span> channel!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-09T16:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "madoumonogatarisegasaturn.webp"
+      },
+      {
+        "type": "comment",
+        "text": "hopefully... lol.... FINALLY MORE !!!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-11T00:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Game Awards Watchalong"
+      },
+      {
+        "type": "comment",
+        "text": "Thursday night!!! Hi"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-11T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "ootremake.webp"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-11T23:00:00.000+00:00",
+    "noLink": true,
+    "noLive": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "KB Decorates Christmas Tree!"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "comment",
+        "text": "on the <span class=\"katabasisColour\">Katabasis</span> channel!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-12T23:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Handcam ASMR!"
+      },
+      {
+        "type": "comment",
+        "text": "(it might end up later... unsure..!!!)"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-13T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "homealonenes.webp"
+      },
+      {
+        "type": "comment",
+        "text": "i think this is going to suck..."
+      }
+    ]
   }
 ]
