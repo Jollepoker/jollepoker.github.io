@@ -14,16 +14,16 @@
                 </svg>
             </div>
             <div class="nepSchedule-nepPullUpDrawerHeader">
-                <img src="/assets/images/twitchemotes/30/nepuPog.webp" />
-                <h3>NEPPIE DAKIMAKURA AVAILABLE NOW!!</h3>
+                <img src="/assets/images/twitchemotes/30/nepuLove.webp" />
+                <h3>SUPPORT NEPPIE ON PATREON!!</h3>
             </div>
         </div>
         <div
 
             class="nepSchedule-nepPullUpDrawerBody"
         >
-            <a href="https://cuddlyoctopus.com/product/neppie-nep/" target="_blank">
-                <img src="/assets/images/site/pullUpDrawer/daki.webp" />
+            <a href="https://www.patreon.com/cw/neppienep" target="_blank">
+                <img src="/assets/images/site/pullUpDrawer/patreon.webp" />
             </a>
         </div>
     </div>
