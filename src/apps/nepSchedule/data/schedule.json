@@ -8528,5 +8528,110 @@
         "text": "i think this is going to suck..."
       }
     ]
+  },
+  {
+    "time": "2026-12-14T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "drunkengoddessreflux.webp"
+      },
+      {
+        "type": "comment",
+        "text": "it is the popular game!!!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-15T14:00:00.000+00:00",
+    "noLink": true,
+    "noLive": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "KB Voice Drama Release!"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "comment",
+        "text": "on the <span class=\"katabasisColour\">Katabasis</span> kofi page!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-15T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "ootremake.webp"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-16T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Art Stream!"
+      },
+      {
+        "type": "comment",
+        "text": "Drawing a cute Christmas Neppie!!! :)"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-18T21:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "KB Christmas Karaoke Relay"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "comment",
+        "text": "I'm up first!! Singing Christmas songs!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-19T18:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "STRAIGHTFACE CHRISTMAS PARTY"
+      },
+      {
+        "type": "comment",
+        "text": "let's celebrate and play games together! <3"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-20T23:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "ASMR..."
+      },
+      {
+        "type": "comment",
+        "text": "not sure what but it will be LIVE!"
+      }
+    ]
   }
 ]
