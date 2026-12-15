@@ -8575,6 +8575,20 @@
     ]
   },
   {
+    "time": "2026-12-15T23:15:00.000+00:00",
+    "streamer": "kikipyonpyon",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "bigwalk.webp"
+      },
+      {
+        "type": "comment",
+        "text": "with <span class=\"kikiColour\">Kiki</span>, <span class=\"mikanColour\">Mikan</span> and <span class=\"aruruColour\">Aruru</span>!"
+      }
+    ]
+  },
+  {
     "time": "2026-12-16T17:00:00.000+00:00",
     "layout": [
       {
