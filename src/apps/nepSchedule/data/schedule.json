@@ -8624,6 +8624,19 @@
     ]
   },
   {
+    "time": "2026-12-19T00:30:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "bigwalk.webp"
+      },
+      {
+        "type": "comment",
+        "text": "with <span class=\"kikiColour\">Kiki</span>, <span class=\"mikanColour\">Mikan</span> and <span class=\"aruruColour\">Aruru</span>!"
+      }
+    ]
+  },
+  {
     "time": "2026-12-19T18:00:00.000+00:00",
     "layout": [
       {
