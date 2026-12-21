@@ -8662,5 +8662,128 @@
         "text": "not sure what but it will be LIVE!"
       }
     ]
+  },
+  {
+    "time": "2026-12-21T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "vrchat.webp"
+      },
+      {
+        "type": "comment",
+        "text": "Christmas worlds?! let's explore!!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-22T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "thegrinchps1.webp"
+      },
+      {
+        "type": "comment",
+        "text": "I HATE the grinch... but I will play his game."
+      }
+    ]
+  },
+  {
+    "time": "2026-12-23T21:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "sleddinggame.webp"
+      },
+      {
+        "type": "comment",
+        "text": "together!!!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-23T23:00:00.000+00:00",
+    "noLink": true,
+    "noLive": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "???"
+      },
+      {
+        "type": "lEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/katabasis.webp"
+      },
+      {
+        "type": "comment",
+        "text": "on the <span class=\"katabasisColour\">Katabasis</span> channel!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-24T16:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "title",
+        "text": "Gremlins Watchalong!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-24T23:00:00.000+00:00",
+    "noLink": true,
+    "noLive": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "Imouto Christmas Eve ASMR!"
+      },
+      {
+        "type": "comment",
+        "text": "video upload on youtube!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-25T18:00:00.000+00:00",
+    "noLink": true,
+    "noLive": true,
+    "layout": [
+      {
+        "type": "title",
+        "text": "Merry Christmas!"
+      },
+      {
+        "type": "lEmote",
+        "reverse": true,
+        "image": "30/nepuPadoru.webp"
+      },
+      {
+        "type": "rEmote",
+        "image": "30/nepuPadoru.webp"
+      },
+      {
+        "type": "comment",
+        "text": "a silly video upload as a gift for you!!!"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-27T17:00:00.000+00:00",
+    "layout": [
+      {
+        "type": "titleLogo",
+        "image": "ootremake.webp"
+      },
+      {
+        "type": "comment",
+        "text": "I'm back home so more GAMING!!!!!"
+      }
+    ]
   }
 ]
