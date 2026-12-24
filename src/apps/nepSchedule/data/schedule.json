@@ -8704,12 +8704,11 @@
   },
   {
     "time": "2026-12-23T23:00:00.000+00:00",
-    "noLink": true,
-    "noLive": true,
+    "youtubeId": "a7U3cbOKi8U",
     "layout": [
       {
         "type": "title",
-        "text": "???"
+        "text": "Santa-san! Cover"
       },
       {
         "type": "lEmote",
